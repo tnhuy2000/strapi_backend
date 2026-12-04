@@ -18,7 +18,6 @@
   "dependencies": {
     "@strapi/plugin-cloud": "5.44.0",
     "@strapi/plugin-users-permissions": "5.44.0",
-    "@strapi/provider-email-nodemailer": "^5.65.0",
     "@strapi/provider-upload-cloudinary": "5.44.0",
     "@strapi/strapi": "5.44.0",
     "better-sqlite3": "12.8.0",
