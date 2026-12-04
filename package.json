@@ -25,6 +25,8 @@
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "react-router-dom": "^6.0.0",
+    "resend": "^6.41.0",
+    "strapi-provider-email-resend": "file:./src/providers/strapi-provider-email-resend",
     "styled-components": "^6.0.0"
   },
   "devDependencies": {
